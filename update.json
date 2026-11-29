@@ -1,0 +1,8 @@
+{
+  "version": "1.4.3",
+  "versionCode": 8,
+  "url": "https://github.com/marstong6/Haibara/releases/download/v1.4.3/Haibara.apk",
+  "notes": "1. 分片下载（2MB 一段）+ 自动重试\n2. 服务器支持 Range\n3. 下载完成做 sha256 校验",
+  "sizeBytes": 56071623,
+  "sha256": "62c1e4fc3910dbdc14b8faf496b444617960b7d76da67dc4c7ea9fd015d73609"
+}
